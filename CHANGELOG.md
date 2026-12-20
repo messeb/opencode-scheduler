@@ -1,6 +1,15 @@
 # Changelog
 
-## 1.0.0 — unreleased
+## 1.1.0 — 2026-12-20
+
+The Schedules tab works again in the OpenCode desktop app 2.6 and newer.
+
+- The desktop app 2.6 is a new native app that no longer loads the old GUI bundles, so the Schedules tab, the titlebar pill and app notifications were gone. The GUI is rewritten for the new plugin format (`plugin.toml`), with the same features.
+- **Requires the desktop app 2.6 or newer for the tab.** On older desktop apps stay on 1.0.0. The scheduler, agent tools and CLI are unchanged.
+- While the app window is in front, scheduler notifications appear as a toast in the app.
+- No build step: the package ships the GUI sources, and installing from a checkout needs no `build:gui`.
+
+## 1.0.0 — 2026-11-21
 
 First release.
 

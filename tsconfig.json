@@ -1,16 +1,12 @@
 {
+  "extends": "@opencode/plugin/gui-experimental/tsconfig.json",
   "compilerOptions": {
-    "target": "ES2022",
-    "module": "ESNext",
-    "moduleResolution": "Bundler",
-    "jsx": "preserve",
-    "jsxImportSource": "solid-js",
-    "strict": true,
-    "skipLibCheck": true,
-    "allowJs": true,
-    "checkJs": false,
-    "noEmit": true,
-    "lib": ["ES2023", "DOM"]
+    "noImplicitAny": true,
+    "paths": {
+      "@opencode/plugin": ["./node_modules/@opencode/plugin/gui-experimental/types/plugin.d.ts"],
+      "@opencode/ui": ["./node_modules/@opencode/plugin/gui-experimental/types/ui.d.ts"]
+    }
   },
-  "include": ["src/interfaces/gui/gui.tsx", "src/interfaces/rpc/contract.js"]
+  "files": ["./node_modules/@opencode/plugin/gui-experimental/opencode.d.ts"],
+  "include": ["src/interfaces/gui/*.js"]
 }

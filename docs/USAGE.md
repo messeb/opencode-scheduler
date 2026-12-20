@@ -25,7 +25,7 @@ opencode-scheduler notify-test --open    # try notification + terminal launch
 
 ## Desktop app: the Schedules tab
 
-- **+ menu → Schedules** in any session opens the side-panel tab. It is also available from the command palette ("Schedules: show overview").
+- **+ menu → Schedules** in a session's side panel opens the side-panel tab. It is also available from the command palette ("Schedules: show overview").
 - A **titlebar pill** shows `N waiting` or `N running`. Click it to open the overview, or a dialog when you are on the home screen.
 - **New schedule** (also in the palette as "Schedules: new schedule") opens the editor:
   - name, project directory (type it or **Choose…** for the native folder picker), enabled switch

@@ -240,9 +240,6 @@ try {
       const changed = setPluginEntry(configFile, PLUGIN_SPEC, true)
       fs.rmSync(LEGACY_SHIM, { force: true })
       console.log(`${changed ? "added" : "already in"} ${configFile}: "plugin": [..., ${JSON.stringify(PLUGIN_SPEC)}]`)
-      if (!fs.existsSync(path.join(ROOT, "dist", "gui-experimental.cjs"))) {
-        console.log("note: desktop GUI bundle missing — run `npm run build:gui` in the plugin folder for the Schedules tab")
-      }
       if (flags.launchd) {
         if (process.platform !== "darwin") fail("--launchd is macOS only; use a systemd user timer running `opencode-scheduler wake`")
         fs.mkdirSync(path.dirname(LAUNCHD_PLIST), { recursive: true })

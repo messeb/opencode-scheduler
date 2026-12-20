@@ -26,7 +26,7 @@ From a checkout of this repo:
 npm run setup && opencode service restart
 ```
 
-`setup` installs the dependencies, builds the desktop tab, links the `opencode-scheduler` command and registers the plugin in `~/.config/opencode/opencode.jsonc`.
+`setup` installs the dependencies, links the `opencode-scheduler` command and registers the plugin in `~/.config/opencode/opencode.jsonc`.
 
 From the OpenCode desktop app:
 
@@ -44,7 +44,7 @@ Then open **Schedules** from the + menu (after the CLI routes, restart the deskt
 
 > Schedule the `triage` skill every weekday at 9:00 in this repo, and focus on new bugs.
 
-Requires opencode 2.x (tested with 2.3.2). Details and other options: [Install](docs/INSTALL.md).
+Requires opencode 2.x; the Schedules tab needs the OpenCode desktop app 2.6 or newer (tested with 2.6.6). Details and other options: [Install](docs/INSTALL.md).
 
 ## Documentation
 

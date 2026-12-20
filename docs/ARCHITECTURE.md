@@ -37,7 +37,7 @@ The code follows domain-driven design. Dependencies point inwards: interfaces an
 | Infrastructure | `src/infrastructure/persistence/` | file repositories for jobs, state, run triggers and the leader lock (`fileStore()`) |
 | | `src/infrastructure/system/` | notifications, terminals, skill/agent catalog, folder picker, opencode config, log |
 | Interfaces | `src/interfaces/opencode/` | the server plugin (composition root), the session adapter, the event translation from opencode events to run events, agent tools, RPC handlers |
-| | `src/interfaces/rpc/contract.js`, `src/interfaces/gui/` | the GUI's RPC contract and the desktop bundle source |
+| | `src/interfaces/rpc/contract.js`, `src/interfaces/gui/` | the GUI's RPC contract and the desktop GUI (`plugin.toml`, `init.js`) |
 | | `bin/cli.js` | the CLI |
 
-Package layout follows opencode's plugin resolution: `exports["."]`/`"./server"` is the server plugin (`src/index.js`), `"./rpc"` the RPC contract, and `"./gui-experimental"` the desktop bundle. opencode hot-reloads the plugin when its files change. Active runs survive a reload; runs from a process that died are marked `lost`.
+Package layout follows opencode's plugin resolution: `exports["."]`/`"./server"` is the server plugin (`src/index.js`), `"./rpc"` the RPC contract, and `"./gui-experimental"` the desktop GUI's `plugin.toml`. opencode hot-reloads the plugin when its files change. Active runs survive a reload; runs from a process that died are marked `lost`.

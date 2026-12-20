@@ -1,4 +1,4 @@
-# Reusable: typecheck, unit tests, GUI build and GUI test on the supported Node versions.
+# Reusable: typecheck and tests on the supported Node versions.
 name: Check
 
 on:
@@ -19,5 +19,3 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
-      - run: npm run build:gui
-      - run: npm run test:gui
